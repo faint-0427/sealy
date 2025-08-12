@@ -1,0 +1,27 @@
+@charset "utf-8";
+
+/* 초기화 css*/
+
+
+html{font-size: 62.5%;}
+/* 여백초기화 */
+*{margin: 0; padding: 0; box-sizing: border-box;}
+
+/* 밑줄 없애기, 글자색 지정 */
+a{text-decoration: none; color: inherit;}
+
+/* 불릿기호 없애기 */
+ol,ul{list-style: none;}
+
+/* 폼요소 초기화/이미지의 line-height 없애기 */
+button,select,input,textarea,img{vertical-align: middle;}
+
+/* 글자 기울임 없애기 */
+address,em{font-style: normal;}
+
+/* 표 초기화(이중선을 단일선으로 표기) */
+table{border-collapse: collapse; width: 100%;}
+
+fieldset{border: none;}
+
+legend{display: none;}
